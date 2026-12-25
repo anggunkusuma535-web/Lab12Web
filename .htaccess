@@ -1,0 +1,13 @@
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /Lab11Web/
+
+    # File dan folder yang tersedia tidak perlu diarahkan
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # URL lainnya diarahkan ke index.php
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>
