@@ -546,14 +546,14 @@ Simpan screenshot halaman demo API:
 3. Akses alamat endpoint:
 
 ```text
-http://localhost/Lab11Web/api/artikel.php
+http://localhost/Lab12Web/api/artikel.php
 ```
 
 4. Periksa apakah data artikel ditampilkan dalam format JSON.
 5. Buka halaman demo:
 
 ```text
-http://localhost/Lab11Web/index.php/artikel/api-demo
+http://localhost/Lab12Web/index.php/artikel/api-demo
 ```
 
 6. Periksa apakah daftar artikel berhasil ditampilkan.
